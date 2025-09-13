@@ -1,6 +1,5 @@
 # `test-ubuntu-git` Container Image
 
-[![Publish test-ubuntu-git Container](https://github.com/actions/checkout/actions/workflows/update-test-ubuntu-git.yml/badge.svg)](https://github.com/actions/checkout/actions/workflows/update-test-ubuntu-git.yml)
 
 ## Purpose
 
@@ -12,4 +11,7 @@ The composition of `test-ubuntu-git` is intentionally minimal.  It is comprised 
 
 # License
 
-`test-ubuntu-git` is released under the [MIT License](/LICENSE).
+`test-ubuntu-git` is released under the [MIT License][def].
+
+
+[def]: /LICENSE
